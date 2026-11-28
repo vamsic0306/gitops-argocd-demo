@@ -85,4 +85,4 @@ spec:
 
 # NOTE: To run nginx completely as non-root, use the nginxinc/nginx-unprivileged
 # image on port 8080. This base image demonstrates common security hardening
-# patterns while keeping the demo compatible with nginx:1.27.x.
+# patterns while keeping the demo compatible with nginx:1.28.x.
