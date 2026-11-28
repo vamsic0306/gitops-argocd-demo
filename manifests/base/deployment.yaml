@@ -28,7 +28,7 @@ spec:
         fsGroup: 101          # nginx group
       containers:
       - name: web
-        image: nginxinc/nginx-unprivileged:1.27
+        image: nginxinc/nginx-unprivileged:1.28
         ports:
         - containerPort: 8080
           name: http
